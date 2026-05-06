@@ -1,0 +1,17 @@
+paths:
+  bronze: bronze
+  silver: silver
+  gold: gold
+  artifacts: artifacts
+  ml_outputs: ml_outputs
+
+database:
+  url_env: DATABASE_URL
+
+cms:
+  # Optional CMS Open Data snapshot (replace with catalog dataset URL/API as needed).
+  fallback_synthetic_rows: 5000
+
+kaggle_notes:
+  fraud_dataset: "Import manually or use bundled synthetic fraud labels from gold mart."
+  medical_cost_dataset: "Optional external premium modeling."

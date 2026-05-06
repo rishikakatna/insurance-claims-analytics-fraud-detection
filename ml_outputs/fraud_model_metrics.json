@@ -1,0 +1,58 @@
+{
+  "random_forest": {
+    "model": "random_forest",
+    "auc": 0.753569696969697,
+    "precision": 0.2873900293255132,
+    "recall": 0.32666666666666666,
+    "f1": 0.30577223088923555,
+    "confusion_matrix": [
+      [
+        1957,
+        243
+      ],
+      [
+        202,
+        98
+      ]
+    ]
+  },
+  "xgboost": {
+    "model": "xgboost",
+    "auc": 0.7215454545454545,
+    "precision": 0.31666666666666665,
+    "recall": 0.06333333333333334,
+    "f1": 0.10555555555555556,
+    "confusion_matrix": [
+      [
+        2159,
+        41
+      ],
+      [
+        281,
+        19
+      ]
+    ]
+  },
+  "selected": {
+    "model": "random_forest",
+    "auc": 0.753569696969697,
+    "precision": 0.2873900293255132,
+    "recall": 0.32666666666666666,
+    "f1": 0.30577223088923555,
+    "confusion_matrix": [
+      [
+        1957,
+        243
+      ],
+      [
+        202,
+        98
+      ]
+    ]
+  },
+  "business_framing": {
+    "review_queue_rule": "top_5_percent_by_score",
+    "estimated_exposure_flagged_usd": 15217441.04,
+    "note": "Exposure is simulated claim dollars in queue for manual SIU review."
+  }
+}

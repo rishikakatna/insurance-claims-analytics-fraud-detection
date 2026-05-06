@@ -1,0 +1,31 @@
+{
+  "roc_auc": 0.5208729655463961,
+  "classification_report": {
+    "0": {
+      "precision": 0.8722677595628415,
+      "recall": 0.5917516218721038,
+      "f1-score": 0.7051352843732744,
+      "support": 2158.0
+    },
+    "1": {
+      "precision": 0.14961389961389962,
+      "recall": 0.45321637426900585,
+      "f1-score": 0.22496371552975328,
+      "support": 342.0
+    },
+    "accuracy": 0.5728,
+    "macro avg": {
+      "precision": 0.5109408295883706,
+      "recall": 0.5224839980705549,
+      "f1-score": 0.46504949995151385,
+      "support": 2500.0
+    },
+    "weighted avg": {
+      "precision": 0.7734087115218262,
+      "recall": 0.5728,
+      "f1-score": 0.6394478137554808,
+      "support": 2500.0
+    }
+  },
+  "framing": "pre_submission high-risk routing"
+}

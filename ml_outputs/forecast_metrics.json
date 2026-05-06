@@ -1,0 +1,34 @@
+{
+  "per_lob": [
+    {
+      "line_of_business": "Commercial Multi-Peril",
+      "status": "fitted",
+      "aic": 180.0524030644562,
+      "history_months": 22
+    },
+    {
+      "line_of_business": "General Liability",
+      "status": "fitted",
+      "aic": 181.3486439737486,
+      "history_months": 22
+    },
+    {
+      "line_of_business": "Homeowners",
+      "status": "fitted",
+      "aic": 178.73623853814593,
+      "history_months": 22
+    },
+    {
+      "line_of_business": "Personal Auto",
+      "status": "fitted",
+      "aic": 184.55841668926502,
+      "history_months": 22
+    },
+    {
+      "line_of_business": "Workers Comp",
+      "status": "fitted",
+      "aic": 181.49200891708642,
+      "history_months": 22
+    }
+  ]
+}
