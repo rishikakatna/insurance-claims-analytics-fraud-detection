@@ -103,18 +103,25 @@ tests/      # pytest coverage for deterministic transforms
 
 Comfortable articulating **loss ratio, combined ratio, IBNR proxies, payer mix, subrogation, SIU workflows, reserving, underwriting tiering, ICD-driven severity regimes, NAIC filings, HIPAA guardrails**.
 
-## Contributing / Git workflow
+## Publishing to GitHub (create repo + push)
 
-Initialize remote + push:
+GitHub requires **your account credentials** (this machine has no token until you set one). After creating a PAT with **repo** (or fine-grained **Contents: Read and write** on this repository), run from the repo root:
 
 ```powershell
-git init
-git add .
-git commit -m "feat: scaffold insurance medallion warehouse + models"
-git remote add origin https://github.com/<your-user>/insurance-claims-analytics-fraud-detection.git
-git branch -M main
+$env:GITHUB_TOKEN = "<paste PAT here>"
+.\scripts\publish_to_github.ps1 -Owner "rishikakatna" -RepoName "insurance-claims-analytics-fraud-detection"
+```
+
+The script creates `rishikakatna/insurance-claims-analytics-fraud-detection` if it does not exist, then pushes `main` and scrubs the token from your `git remote` URL.
+
+Manual alternative:
+
+```powershell
+git remote add origin https://github.com/rishikakatna/insurance-claims-analytics-fraud-detection.git
 git push -u origin main
 ```
+
+(Only works after the empty repo exists on GitHub and you authenticate via browser or credential manager.)
 
 ---
 
