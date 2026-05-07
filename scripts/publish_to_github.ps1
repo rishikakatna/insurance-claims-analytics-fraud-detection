@@ -19,7 +19,7 @@ param(
     [string] $RepoName = "insurance-claims-analytics-fraud-detection",
 
     [Parameter(Mandatory = $false)]
-    [string] $Description = "Insurance Claims Analytics & Fraud Detection — medallion pipeline, ML, BI (Power BI / Tableau / Looker)."
+    [string] $Description = "Insurance Claims Analytics and Fraud Detection - medallion pipeline, ML, BI (Power BI / Tableau / Looker)."
 )
 
 $ErrorActionPreference = "Stop"
